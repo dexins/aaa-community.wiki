@@ -21,7 +21,7 @@ Imps -> Imps
 
 Imp destruction -> Imp disobedience
 
-Arcane Sign -> Golden Sign
+Arcane Glyph -> Golden Glyph
 
 Arcane Sigil -> Golden Sigil
 
