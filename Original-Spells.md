@@ -36,9 +36,9 @@ Lava Bomb -> Fire Bomb
 
 Magma Bomb -> Mega Fire Bomb
 
-Napalm -> Breath of Fire
+Napalm -> Liquid Fire (Breath of Fire?)
 
-Napalm Bomb -> (Fire-)breathing Bomb
+Napalm Bomb -> Liquid Fire Bomb ((Fire-)breathing Bomb)
 
 Fire Shield, Wall, Rain of Fire -> unchanged
 
